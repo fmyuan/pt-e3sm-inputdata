@@ -1,5 +1,6 @@
 <ParameterList name="Main" type="ParameterList">
   <ParameterList name="mesh" type="ParameterList">
+    <Parameter name="partitioner" type="string" value="from exodus file"/>
     <ParameterList name="surface" type="ParameterList">
       <Parameter name="mesh type" type="string" value="surface"/>
       <ParameterList name="surface parameters" type="ParameterList">
@@ -9,8 +10,8 @@
     <ParameterList name="domain" type="ParameterList">
       <Parameter name="mesh type" type="string" value="read mesh file"/>
       <ParameterList name="read mesh file parameters" type="ParameterList">
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
       </ParameterList>
     </ParameterList>
   </ParameterList>
@@ -26,106 +27,112 @@
     </ParameterList>
     <ParameterList name="bottom" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="face" />
+        <Parameter name="label" type="string" value="1"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="face"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="surface" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="2" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="face" />
+        <Parameter name="label" type="string" value="2"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="face"/>
+      </ParameterList>
+    </ParameterList>
+    <ParameterList name="surface outlet" type="ParameterList">
+      <ParameterList name="region: plane" type="ParameterList">
+        <Parameter name="point" type="Array(double)" value="{550., 0.0}}"/>
+        <Parameter name="normal" type="Array(double)" value="{1.0, 0.0}}"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 01" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1001" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1001"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 02" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1002" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1002"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 03" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1003" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1003"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 04" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1004" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1004"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 05" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1005" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1005"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 06" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1006" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1006"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 07" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1007" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1007"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 08" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1008" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1008"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 09" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1009" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1009"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 10" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1010" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1010"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
     <ParameterList name="soil layer 11_15" type="ParameterList">
       <ParameterList name="region: labeled set" type="ParameterList">
-        <Parameter name="label" type="string" value="1011" />
-        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/hillslope_elm4ats_tempest2d.exo" />
-        <Parameter name="format" type="string" value="Exodus II" />
-        <Parameter name="entity" type="string" value="Cell" />
+        <Parameter name="label" type="string" value="1011"/>
+        <Parameter name="file" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_transect.exo"/>
+        <Parameter name="format" type="string" value="Exodus II"/>
+        <Parameter name="entity" type="string" value="Cell"/>
       </ParameterList>
     </ParameterList>
   </ParameterList>
@@ -133,8 +140,9 @@
   <ParameterList name="cycle driver" type="ParameterList">
     <Parameter name="start time" type="double" value="0.0"/>
     <Parameter name="start time units" type="string" value="s"/>
-    <Parameter name="end time" type="double" value="200.0"/>
-    <Parameter name="end time units" type="string" value="y"/>
+    <Parameter name="end time" type="double" value="2.0"/>
+    <Parameter name="end time units" type="string" value="d"/>
+
     <ParameterList name="PK tree" type="ParameterList">
       <ParameterList name="Top level MPC" type="ParameterList">
         <Parameter name="PK type" type="string" value="coupled water"/>
@@ -162,8 +170,8 @@
           <Parameter name="max backtrack steps" type="int" value="5"/>
           <Parameter name="backtrack lag" type="int" value="0"/>
           <Parameter name="backtrack factor" type="double" value="0.5"/>
-          <Parameter name="backtrack tolerance" type="double" value="0.0001"/>
-          <Parameter name="nonlinear tolerance" type="double" value="1e-8"/>
+          <Parameter name="backtrack tolerance" type="double" value="0.001"/>
+          <Parameter name="nonlinear tolerance" type="double" value="1e-7"/>
           <Parameter name="diverged tolerance" type="double" value="10000000000.0"/>
           <Parameter name="limit iterations" type="int" value="25"/>
           <Parameter name="make one iteration" type="bool" value="true"/>
@@ -188,7 +196,14 @@
       </ParameterList>
 
       <ParameterList name="inverse" type="ParameterList">
-        <Parameter name="preconditioning method" type="string" value="block ilu"/>
+        <Parameter name="preconditioning method" type="string" value="boomer amg"/>
+        <ParameterList name="boomer amg parameters" type="ParameterList">
+          <Parameter name="cycle iterations" type="int" value="3"/>
+          <Parameter name="smoother sweeps" type="int" value="2"/>
+          <Parameter name="strong threshold" type="double" value="0.5"/>
+          <Parameter name="tolerance" type="double" value=" 0"/>
+        </ParameterList>
+        <!--  Parameter name="preconditioning method" type="string" value="block ilu"/ -->
         <Parameter name="iterative method" type="string" value="gmres"/>
         <ParameterList name="gmres parameters" type="ParameterList">
           <Parameter name="preconditioning strategy" type="string" value="left"/>
@@ -209,7 +224,7 @@
       <Parameter name="source term is differentiable" type="bool" value="false"/>
       <Parameter name="permeability rescaling" type="double" value="10000000.0"/>
       <Parameter name="relative permeability method" type="string" value="upwind with Darcy flux"/>
-      <!-- Parameter name="debug cells" type="Array(int)" value="{0,14}"/ -->
+      <Parameter name="debug cells" type="Array(int)" value="{0,14}"/>
       <ParameterList name="diffusion" type="ParameterList">
         <Parameter name="discretization primary" type="string" value="mfd: optimized for sparsity"/>
       </ParameterList>
@@ -221,10 +236,10 @@
       <ParameterList name="boundary conditions" type="ParameterList">
         <ParameterList name="seepage face pressure">
           <ParameterList name="bottom">
-            <Parameter name="regions" type="Array(string)" value="{bottom}" />
+            <Parameter name="regions" type="Array(string)" value="{bottom}"/>
             <ParameterList name="boundary pressure">
               <ParameterList name="function-constant">
-                <Parameter name="value" type="double" value="101325" />
+                <Parameter name="value" type="double" value="400000"/>
               </ParameterList>
             </ParameterList>
           </ParameterList>
@@ -232,13 +247,9 @@
       </ParameterList>
 
       <ParameterList name="initial conditions" type="ParameterList">
-        <Parameter name="initialize faces from cells" type="bool" value="true" />
-        <Parameter name="hydrostatic head [m]" type="double" value="-3.875" />
-        <Parameter name="hydrostatic water density [kg m^-3]" type="double" value="1000" />
-      </ParameterList>
-
-      <ParameterList name="verbose object" type="ParameterList">
-        <Parameter name="verbosity level" type="string" value="none" />
+        <Parameter name="initialize faces from cells" type="bool" value="true"/>
+        <Parameter name="hydrostatic head [m]" type="double" value="-.5"/>
+        <Parameter name="hydrostatic water density [kg m^-3]" type="double" value="1000.0"/>
       </ParameterList>
 
     </ParameterList>
@@ -251,18 +262,25 @@
       <Parameter name="water source in meters" type="bool" value="true"/>
       <Parameter name="source key" type="string" value="surface-water_source"/>
       <Parameter name="source term is differentiable" type="bool" value="false"/>
-      <Parameter name="debug cells" type="Array(int)" value="{0}"/>
+      <Parameter name="debug cells" type="Array(int)" value="{0,1}"/>
       <ParameterList name="diffusion" type="ParameterList">
         <Parameter name="discretization primary" type="string" value="fv: default"/>
       </ParameterList>
 
+      <ParameterList name="diffusion preconditioner" type="ParameterList">
+        <Parameter name="include Newton correction" type="bool" value="true"/>
+      </ParameterList>
+
       <ParameterList name="boundary conditions" type="ParameterList">
+        <ParameterList name="critical depth" type="ParameterList">
+          <ParameterList name="outlet" type="ParameterList">
+            <Parameter name="regions" type="Array(string)" value="{surface outlet}"/>
+          </ParameterList>
+        </ParameterList>
       </ParameterList>
 
       <ParameterList name="initial conditions" type="ParameterList">
-
         <Parameter name="initialize surface head from subsurface" type="bool" value="true"/>
-
       </ParameterList>
 
     </ParameterList>
@@ -272,6 +290,21 @@
   <ParameterList name="state" type="ParameterList">
     <ParameterList name="evaluators" type="ParameterList">
 
+      <ParameterList name="surface-latitude" type="ParameterList">
+        <Parameter name="evaluator type" type="string" value="independent variable from file"/>
+        <Parameter name="constant in time" type="bool" value="true"/>
+        <Parameter name="filename" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_surface_transect.h5"/>
+        <Parameter name="variable name" type="string" value="latitude"/>
+        <Parameter name="domain name" type="string" value="surface"/>
+      </ParameterList>  
+      <ParameterList name="surface-longitude" type="ParameterList">
+        <Parameter name="evaluator type" type="string" value="independent variable from file"/>
+        <Parameter name="constant in time" type="bool" value="true"/>
+        <Parameter name="filename" type="string" value="/Users/f9y/mygithub/ATS_REPOS/COMPASS-ELM-ATS/inputdata/lnd/clm2/ats/tempest_surface_transect.h5"/>
+        <Parameter name="variable name" type="string" value="longitude"/>
+        <Parameter name="domain name" type="string" value="surface"/>
+      </ParameterList>  
+      
       <ParameterList name="surface-potential_transpiration" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="multiplicative evaluator"/>
         <Parameter name="dependencies" type="Array(string)" value="{surface-potential_transpiration_mps, surface-molar_density_liquid}"/>
@@ -281,7 +314,7 @@
       <ParameterList name="transpiration" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="transpiration distribution, relative permeability"/>
         <Parameter name="potential transpiration key" type="string" value="surface-potential_transpiration"/>
-        <!-- Parameter name="debug cells" type="Array(int)" value="{0,14}"/ -->
+        <!-- <Parameter name="debug cells" type="Array(int)" value="{0,10}"/> -->
       </ParameterList>
 
       <ParameterList name="surface-transpiration" type="ParameterList">
@@ -291,6 +324,7 @@
         <Parameter name="divide by density" type="bool" value="true"/>
         <Parameter name="debug cells" type="Array(int)" value="{0}"/>
       </ParameterList>
+
 
 
       <ParameterList name="surface-evaporation" type="ParameterList">
@@ -315,13 +349,15 @@
       <ParameterList name="surface-water_source" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="additive evaluator"/>
         <Parameter name="dependencies" type="Array(string)" value="{surface-gross_water_source, surface-evaporation}"/>
+        <!-- Parameter name="dependencies" type="Array(string)" value="{surface-potential_infiltration, surface-evaporation}"/ -->
         <Parameter name="surface-evaporation coefficient" type="double" value="-1.0"/>
-        <Parameter name="debug cells" type="Array(int)" value="{0}"/>
+        <Parameter name="debug cells" type="Array(int)" value="{0,10}"/>
       </ParameterList>
       
       <ParameterList name="surface-ponded_depth" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="ponded depth"/>
       </ParameterList>
+
       <ParameterList name="surface-ponded_depth_bar" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="ponded depth"/>
         <Parameter name="ponded depth bar" type="bool" value="true"/>
@@ -335,18 +371,24 @@
       <ParameterList name="surface-water_content" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="overland pressure water content"/>
       </ParameterList>
+
       <ParameterList name="water_content" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="richards water content"/>
-        <Parameter name="debug cells" type="Array(int)" value="{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14}"/>
+        <Parameter name="debug cells" type="Array(int)" value="{0,14}"/>
+        <ParameterList name="verbose object" type="ParameterList">
+          <Parameter name="verbosity level" type="string" value="extreme"/>
+        </ParameterList>
       </ParameterList>
-
-      <!-- this becomes runoff generation qflx_surf in ELM, divide by both surface area and density to get m per second -->
+      
       <!-- positive is outward -->
       <ParameterList name="surface-runoff_generation_mps" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="multiplicative reciprocal"/>
         <Parameter name="multiplicative dependency keys" type="Array(string)" value="{surface-runoff_generation}"/>
         <Parameter name="reciprocal dependency keys" type="Array(string)" value="{surface-molar_density_liquid, surface-cell_volume}"/>
         <Parameter name="debug cells" type="Array(int)" value="{0}"/>
+        <ParameterList name="verbose object" type="ParameterList">
+          <Parameter name="verbosity level" type="string" value="extreme"/>
+        </ParameterList>
       </ParameterList>
 
       <!-- divergence of q_surf in mols per second -->
@@ -360,7 +402,7 @@
         <Parameter name="evaluator type" type="string" value="multiplicative reciprocal"/>
         <Parameter name="multiplicative dependency keys" type="Array(string)" value="{surface-baseflow}"/>
         <Parameter name="reciprocal dependency keys" type="Array(string)" value="{surface-molar_density_liquid, surface-cell_volume}"/>
-        <Parameter name="debug cells" type="Array(int)" value="{0}"/>
+        <!-- <Parameter name="debug cells" type="Array(int)" value="{0}"/> -->
       </ParameterList>
 
       <!-- must subtract off exfiltration (positive out) as that is not baseflow, in mols per second -->
@@ -368,7 +410,7 @@
         <Parameter name="evaluator type" type="string" value="additive evaluator"/>
         <Parameter name="dependencies" type="Array(string)" value="{surface-column_total_flux_divergence, surface-surface_subsurface_flux}"/>
         <Parameter name="surface-surface_subsurface_flux coefficient" type="double" value="-1"/>
-        <Parameter name="debug cells" type="Array(int)" value="{0}"/>
+        <!-- <Parameter name="debug cells" type="Array(int)" value="{0}"/> -->
       </ParameterList>
 
       <!-- just sum up divergence of fluxes to get column total divergence in mol per second -->
@@ -384,7 +426,6 @@
       
       <ParameterList name="capillary_pressure_gas_liq" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="capillary pressure, atmospheric gas over liquid"/>
-        <Parameter name="debug cells" type="Array(int)" value="{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14}"/>
       </ParameterList>
 
       <ParameterList name="surface-mass_density_liquid" type="ParameterList">
@@ -426,15 +467,15 @@
         <Parameter name="model parameters" type="string" value="WRM parameters"/>
         <Parameter name="evaluator type" type="string" value="water retention model"/>
         <ParameterList name="verbose object" type="ParameterList">
-          <Parameter name="verbosity level" type="string" value="none"/>
+          <Parameter name="verbosity level" type="string" value="low"/>
         </ParameterList>
-        <!-- Parameter name="debug cells" type="Array(int)" value="{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14}"/ -->
       </ParameterList>
+
       <ParameterList name="saturation_gas" type="ParameterList">
         <Parameter name="model parameters" type="string" value="WRM parameters"/>
         <Parameter name="evaluator type" type="string" value="water retention model"/>
         <ParameterList name="verbose object" type="ParameterList">
-          <Parameter name="verbosity level" type="string" value="none"/>
+          <Parameter name="verbosity level" type="string" value="low"/>
         </ParameterList>
       </ParameterList>      
 
@@ -448,6 +489,12 @@
         </ParameterList>
       </ParameterList>
 
+      <!-- <ParameterList name="porosity" type="ParameterList"> -->
+      <!--   <Parameter name="evaluator type" type="string" value="additive evaluator"/> -->
+      <!--   <Parameter name="dependencies" type="Array(string)" value="{base_porosity}"/> -->
+      <!-- </ParameterList> -->
+
+      
       <ParameterList name="permeability" type="ParameterList">
         <Parameter name="evaluator type" type="string" value="independent variable tensor"/>
         <Parameter name="constant in time" type="bool" value="true"/>
@@ -502,16 +549,17 @@
       </ParameterList>
 
     </ParameterList>
+    
     <ParameterList name="model parameters" type="ParameterList">
       <ParameterList name="WRM parameters" type="ParameterList">
         <ParameterList name="all layers" type="ParameterList">
           <Parameter name="region" type="string" value="computational domain"/>
           <Parameter name="wrm type" type="string" value="van Genuchten"/>
           <Parameter name="van Genuchten alpha [Pa^-1]" type="double" value="0.0006116"/>
-          <Parameter name="van Genuchten n [-]" type="double" value="2.0"/>
-          <Parameter name="residual saturation [-]" type="double" value="0.05"/>
-          <Parameter name="smoothing interval width [saturation]" type="double" value="0.1"/>
-          <Parameter name="dessicated zone thickness [m]" type="double" value="0.05"/>
+          <Parameter name="van Genuchten n [-]" type="double" value="1.5"/>
+          <Parameter name="residual saturation [-]" type="double" value="0.1"/>
+          <Parameter name="smoothing interval width [saturation]" type="double" value="0.05"/>
+          <Parameter name="dessicated zone thickness [m]" type="double" value="0.1"/>
         </ParameterList>
       </ParameterList>
       <ParameterList name="land cover types" type="ParameterList">
@@ -537,16 +585,97 @@
       </ParameterList>
     </ParameterList>
   </ParameterList>
+
+  <ParameterList name="observations" type="ParameterList">
+    <ParameterList name="fluxes" type="ParameterList">
+      <Parameter name="observation output filename" type="string" value="water_balance.dat"/>
+      <Parameter name="write interval" type="int" value="10"/>
+      <Parameter name="time units" type="string" value="d"/>
+      <Parameter name="times start period stop" type="Array(double)" value="{0.0, 1.0, -1.0}"/>
+      <Parameter name="times start period stop units" type="string" value="d"/>
+      <ParameterList name="observed quantities" type="ParameterList">
+        <ParameterList name="surface water content [mol]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-water_content"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="extensive integral"/>
+          <Parameter name="location name" type="string" value="cell"/>
+        </ParameterList>
+        <ParameterList name="subsurface water content [mol]" type="ParameterList">
+          <Parameter name="variable" type="string" value="water_content"/>
+          <Parameter name="region" type="string" value="computational domain"/>
+          <Parameter name="functional" type="string" value="extensive integral"/>
+          <Parameter name="location name" type="string" value="cell"/>
+        </ParameterList>
+        <ParameterList name="runoff generation [mol d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-water_flux"/>
+          <Parameter name="direction normalized flux" type="bool" value="true"/>
+          <Parameter name="region" type="string" value="surface outlet"/>
+          <Parameter name="functional" type="string" value="extensive integral"/>
+          <Parameter name="location name" type="string" value="face"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+
+        <ParameterList name="evaporation [m d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-evaporation"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="average"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+        <ParameterList name="potential evaporation [m d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-potential_evaporation"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="average"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+
+        <ParameterList name="transpiration [m d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-transpiration"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="average"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+        
+        <ParameterList name="potential transpiration [m d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-potential_transpiration"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="average"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+        
+        <ParameterList name="water source [m d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-water_source"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="average"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+
+        <ParameterList name="exfiltration [mol d^-1]" type="ParameterList">
+          <Parameter name="variable" type="string" value="surface-surface_subsurface_flux"/>
+          <Parameter name="region" type="string" value="surface domain"/>
+          <Parameter name="functional" type="string" value="extensive integral"/>
+          <Parameter name="location name" type="string" value="cell"/>
+          <Parameter name="time integrated" type="bool" value="true"/>
+        </ParameterList>
+      </ParameterList>
+    </ParameterList>
+  </ParameterList>
+
   <ParameterList name="visualization">
     <ParameterList name="domain">
-      <Parameter name="cycles start period stop" type="Array(int)" value="{0, 1, -1}"/>
+      <!-- <Parameter name="cycles start period stop" type="Array(int)" value="{0, 1, -1}"/> -->
       <Parameter name="times start period stop" type="Array(double)" value="{0.0, 1.0, -1.0}"/>
       <Parameter name="times start period stop units" type="string" value="d"/>
     </ParameterList>
     <ParameterList name="surface">
-      <Parameter name="cycles start period stop" type="Array(int)" value="{0, 1, -1}"/>
+      <!-- <Parameter name="cycles start period stop" type="Array(int)" value="{0, 1, -1}"/> -->
       <Parameter name="times start period stop" type="Array(double)" value="{0.0, 1.0, -1.0}"/>
       <Parameter name="times start period stop units" type="string" value="d"/>
     </ParameterList>
   </ParameterList>
+
 </ParameterList>
