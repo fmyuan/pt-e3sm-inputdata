@@ -1,0 +1,9 @@
+./xmlchange --force LND_DOMAIN_FILE=domain.lnd.oakharbor_transect.nc
+./xmlchange --force ATM_DOMAIN_FILE=domain.lnd.oakharbor_transect.nc
+./xmlchange --force LND_DOMAIN_PATH="\$DIN_LOC_ROOT/share/domains/domain.clm"
+./xmlchange --force ATM_DOMAIN_PATH="\$DIN_LOC_ROOT/share/domains/domain.clm"
+./xmlchange --force ELM_USRDAT_NAME=5x1pt_Oakharbor
+./xmlchange --force NTASKS=1
+./xmlchange --force NTHRDS=1
+./xmlchange --force ELM_CONFIG_OPTS="-phys elm -cppdefs ' -DMODAL_AER -DCPL_BYPASS'"
+./xmlchange --force ATM_NCPL=8
